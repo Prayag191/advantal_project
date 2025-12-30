@@ -1,0 +1,17 @@
+package com.prayag.controller;
+
+import com.prayag.response.ApiResponse;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HomeController {
+
+    @GetMapping("/yes")
+    public ApiResponse HomeControllerHandler()
+    {
+        ApiResponse apiResponse=new ApiResponse();
+        apiResponse.setMessage("Welcome to ecommerce multivandor");
+        return apiResponse;
+    }
+}
